@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OctopusOn | Development Environments and App Resources</title>
+  <meta name="description" content="Explore OctopusOn web, desktop, and mobile apps. Compare containers and virtual machines for local development and find the right tool.">
+  <meta property="og:type" content="profile">
+  <meta name="theme-color" content="#0b1529">
+  <link rel="canonical" href="https://octopuson.onrender.com/">
+  <link rel="icon" href="/octopuson.png" type="image/png">
+  <style>
+    :root{color-scheme:dark;background:#0b1529;color:#edf4ff;font:16px/1.65 system-ui,sans-serif}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(ellipse at 15% 0%,#233f7c 0%,transparent 46rem)}
+    main,footer{max-width:58rem;margin:auto;padding-inline:clamp(1rem,5vw,3.25rem)}
+    .hero{padding-block:clamp(2.4rem,8vw,5rem) 2rem}
+    .hero img{display:block;width:5.5rem;height:5.5rem;border-radius:50%;margin-bottom:1.4rem}
+    h1,h2,h3{line-height:1.15;margin:0 0 .65rem;letter-spacing:-.025em}
+    h1{font-size:clamp(3.1rem,11vw,6rem);letter-spacing:-.07em}
+    h2{font-size:clamp(1.65rem,4.8vw,2.65rem)}
+    h3{font-size:1.3rem}
+    p{margin:.45rem 0 1rem;max-width:60ch}
+    .lead{font-size:clamp(1rem,3vw,1.25rem);color:#dae5ff}
+    a{color:#b7d5ff;text-underline-offset:.2em}
+    a:focus-visible{outline:2px solid white;outline-offset:4px}
+    .primary{display:inline-block;border-radius:.5rem;padding:.65rem .95rem;background:#b7d5ff;color:#081833;text-decoration:none;font-weight:700}
+    section{border-top:1px solid #465979;padding-block:2rem}
+    .options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.2rem}
+    .options div{background:#162541;border:1px solid #405779;border-radius:.85rem;padding:1.1rem}
+    ul{padding-inline-start:1.2rem;margin:0}
+    footer{padding-block:.35rem 2.6rem;color:#d3dff5}
+    @media (max-width:38rem){.options{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <img src="/octopuson.png" width="240" height="240" alt="OctopusOn logo">
+    <h1>OctopusOn</h1>
+    <p class="lead">We build web, desktop, and mobile apps. Our developer tools help teams test changes, inspect running services, and manage the environments they work in.</p>
+    <a class="primary" href="https://octopuson.com/">Official OctopusOn website</a>
+  </div>
+  <section aria-labelledby="dev-environments">
+    <h2 id="dev-environments">Containers or virtual machines?</h2>
+    <p>Choose based on what you need to reproduce. When a bug involves the operating system, use a guest OS. When it depends on how your application and its services fit together, use containers.</p>
+    <div class="options">
+      <div><h3>Use a container for an app stack</h3><p>Start with containers when you want to run a reproducible combination such as a web app and a database. Use <a href="https://octopuson.com/en/octocontainer">OctoContainer</a> to see what is running on local or remote container hosts.</p></div>
+      <div><h3>Use a VM for a guest OS</h3><p>Start with a virtual machine when you need to test packages, installers, or system settings in a separate operating system. <a href="https://octopuson.com/en/octovm">OctoVM</a> provides a way to run guest environments on supported Macs.</p></div>
+    </div>
+  </section>
+  <section aria-labelledby="resources">
+    <h2 id="resources">Apps and updates</h2>
+    <ul>
+      <li><a href="https://octopuson.com/en/programs">Browse the application catalog</a></li>
+      <li><a href="https://octopuson.com/en/tools">Try the browser tools</a></li>
+      <li><a href="https://www.youtube.com/@Octopusoncom">Watch OctopusOn on YouTube</a></li>
+    </ul>
+  </section>
+</main>
+<footer>Many Arms. Many Talents. One Ecosystem.</footer>
+</body>
+</html>
